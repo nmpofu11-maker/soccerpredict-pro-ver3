@@ -1,0 +1,21 @@
+﻿# Virtual Environment
+venv/
+env/
+
+# Python cache
+__pycache__/
+*.py[cod]
+*.class
+
+# Local Learning Data & Snapshots (Keep your data private)
+model_weights.json
+settled_matches.json
+snapshots/
+
+# Environment Variables
+.env
+*.env
+
+# OS files
+.DS_Store
+Thumbs.db
